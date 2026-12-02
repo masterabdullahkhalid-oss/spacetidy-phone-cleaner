@@ -77,6 +77,8 @@ internal fun StorageOverviewHeader(
                 text = Formatter.formatShortFileSize(context, state.freeBytes),
                 style = MaterialTheme.typography.headlineSmall,
                 fontWeight = FontWeight.Medium,
+                // Healthy free space reads in brand green; turns to the error colour when nearly full.
+                color = if (nearlyFull) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary,
             )
             Spacer(modifier = Modifier.width(6.dp))
             Text(
