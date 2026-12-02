@@ -1,6 +1,6 @@
 <img src="https://github.com/d4rken-org/sdmaid-se/raw/main/.assets/banner.png" width="400" alt="Banner">
 
-# SD Maid 2/SE
+# SpaceTidy: Phone Cleaner
 
 [![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/d4rken-org/sdmaid-se?include_prereleases)](https://github.com/d4rken-org/sdmaid-se/releases/latest)
 [![RB Status](https://shields.rbtlog.dev/simple/com.kmtech.spacetidy)](https://shields.rbtlog.dev/com.kmtech.spacetidy)
@@ -12,10 +12,11 @@
 [![Google Play Downloads](https://img.shields.io/endpoint?color=green&logo=google-play&logoColor=green&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.kmtech.spacetidy%26l%3DGoogle%2520Play%26m%3D%24totalinstalls)](https://github.com/d4rken-org/sdmaid-se#download)
 [![Discord](https://img.shields.io/badge/Discord-SDMaid-5865F2?logo=discord&logoColor=white)](https://discord.gg/8Fjy6PTfXu)
 
-> _**SD Maid 2/SE is actively being worked on and not feature complete. Feature requests are welcome!**_
+> _**SpaceTidy is actively being worked on and not feature complete. Feature requests are welcome!**_
 
-[SD Maid SE](https://github.com/d4rken-org/sdmaid-se) (AKA SD Maid 2) is a file management tool for Android that
-specialises in maintenance. Its core purpose is freeing up space and removing unwanted data.
+SpaceTidy is a file management tool for Android that specialises in maintenance. Its core purpose is freeing up
+space and removing unwanted data. It is based on the open-source [SD Maid SE](https://github.com/d4rken-org/sdmaid-se)
+(GPL v3).
 
 Features include:
 
@@ -56,7 +57,7 @@ The Google Play version may show limited Google Mobile Ads to free users. The FO
 Development is financed by individual user contributions, i.e. you buying the upgrade on Google Play or becoming a
 sponsor ❤️.
 
-* Upgrade to **SD Maid SE Pro** on [Google Play](https://play.google.com/store/apps/details?id=com.kmtech.spacetidy)
+* Upgrade to **SpaceTidy Pro** on [Google Play](https://play.google.com/store/apps/details?id=com.kmtech.spacetidy)
 * [Become a sponsor](https://github.com/sponsors/d4rken) on GitHub
 * [Buy me a coffee](https://buymeacoffee.com/tydarken) ☕
 
