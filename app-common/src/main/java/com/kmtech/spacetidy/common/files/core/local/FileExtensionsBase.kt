@@ -13,6 +13,7 @@ import java.nio.file.DirectoryIteratorException
 import java.nio.file.Files
 
 fun File(vararg crumbs: String): File {
+    require(crumbs.isNotEmpty()) { "File(vararg) needs at least one path crumb" }
     var compacter = File(crumbs[0])
     for (i in 1 until crumbs.size) {
         compacter = File(compacter, crumbs[i])
@@ -30,7 +31,9 @@ fun File.tryMkDirs(): File {
         }
     }
 
-    if (mkdirs()) {
+    // isDirectory re-check covers a concurrent creation between the exists() check above and here:
+    // mkdirs() then returns false although the directory now exists (TOCTOU).
+    if (mkdirs() || isDirectory) {
         log(TAG, VERBOSE) { "Directory created: $this" }
         return this
     } else {
@@ -50,7 +53,9 @@ fun File.tryMkFile(): File {
 
     if (parentFile?.exists() == false) parentFile?.tryMkDirs()
 
-    if (createNewFile()) {
+    // isFile re-check covers a concurrent creation between the exists() check above and here:
+    // createNewFile() then returns false although the file now exists (TOCTOU).
+    if (createNewFile() || isFile) {
         log(TAG, VERBOSE) { "File created: $this" }
         return this
     } else {
@@ -124,9 +129,14 @@ fun File.isSymbolicLink(): Boolean = try {
     false
 }
 
-fun File.createSymlink(target: File): Boolean {
+fun File.createSymlink(target: File): Boolean = try {
     Os.symlink(target.path, this.path)
-    return this.exists()
+    // Verify the link node itself exists (NOFOLLOW): a dangling symlink to a not-yet-created target
+    // is still a successful creation, but exists() follows the link and would wrongly report failure.
+    isSymbolicLink()
+} catch (e: Exception) {
+    log(TAG, WARN) { "createSymlink($this -> $target) failed: $e" }
+    false
 }
 
 fun File.readLink(): String? = try {
