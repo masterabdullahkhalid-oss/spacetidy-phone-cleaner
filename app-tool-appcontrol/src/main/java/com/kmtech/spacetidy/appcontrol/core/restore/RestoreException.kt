@@ -1,0 +1,10 @@
+package com.kmtech.spacetidy.appcontrol.core.restore
+
+import com.kmtech.spacetidy.common.pkgs.features.InstallId
+import okio.IOException
+
+open class RestoreException @JvmOverloads constructor(
+    message: String? = null,
+    installId: InstallId? = null,
+    cause: Throwable? = null,
+) : IOException(message ?: "Failed to restore $installId", cause)

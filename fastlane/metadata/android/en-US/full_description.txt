@@ -1,0 +1,58 @@
+<i>SpaceTidy: Phone Cleaner</i> helps you understand and manage storage on your Android device.
+
+Nobody is perfect and neither is Android.
+
+* Apps you have already removed leave something behind.
+* Logs, crash reports and other files you don't want are constantly being created.
+* Your storage is collecting files and folders you don't recognize.
+* Duplicate photos in your gallery.
+
+Let’s not go on here… Let SpaceTidy help you!
+
+SpaceTidy is an app and file manager that compares files with installed apps to help you identify app leftovers and review what can be removed to free up storage space.
+
+✨ Clean up after uninstalling apps
+
+If apps create files outside their designated folders, those files can remain after uninstall. CorpseFinder identifies app remnants, shows which app they belonged to, and lets you review them before removal.
+
+🔍 Search your device the smart way
+
+Find empty folders, temporary files, APK files and more. Create your own search filters, review matching files, then choose what to remove with SystemCleaner.
+
+🧹 Delete expendable files and hidden caches
+
+Thumbnails, trash bins, offline caches and more: AppCleaner finds apps with expendable files and lets you review the results before cleaning.
+
+📦 Manage all of your apps
+
+Browse, search and sort installed apps with AppControl. Available controls depend on the app and Android version; user and system apps are shown where Android allows access.
+
+📊 What is using all your space
+
+StorageAnalyzer shows how apps, media, system data and other files use space across device storage, SD cards and USB storage.
+
+📷 Find duplicate data
+
+Duplicate downloads and similar photos can accumulate over time. Deduplicator finds exact and similar files so you can review the matches and choose which copies to remove.
+
+👆 Declutter with a swipe
+
+Pick a folder and go through files one by one with simple swipes to keep, delete, or skip. The "Swiper" tool lets you review all decisions before anything is deleted, and you can save a session to continue later.
+
+🗓️ Schedule maintenance
+
+Use Scheduler to set up supported maintenance actions to run on a schedule.
+
+🗜️ Save space without deleting photos
+
+Photos can take up a lot of storage, but you don't always want to remove them. The "Media Squeeze" tool compresses your images with adjustable quality settings to free up space while keeping your pictures.
+
+The free Google Play version may show limited ads. Ads do not block scanning or cleaning. Google Mobile Ads may process device identifiers, IP address, ad interactions and diagnostics, as described in the privacy policy. SpaceTidy does not send file paths, installed-app lists, scan results or cleaning history to the ads SDK. Some features require a paid upgrade. The Pro edition and FOSS build are ad-free.
+
+SpaceTidy is optimized for modern Android versions and focused on helping you manage storage.
+
+This app has optional features that utilize the AccessibilityService API to automate tedious actions.
+Using the AccessibilityService API, this app can click buttons for you to perform operations on multiple apps, e.g. deleting caches.
+This app does not use the AccessibilityService API to collect information.
+
+SpaceTidy is an Android file manager and cleaner.

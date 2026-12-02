@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Solid brand green used behind the white logo on the launch splash. Fixed in both light and
+         dark so the white logo always has contrast. -->
+    <color name="splash_background">#0C6E46</color>
+
+    <!-- Branded launch splash (androidx core-splashscreen). postSplashScreenTheme hands off to the
+         normal app theme once Compose is ready. -->
+    <style name="Theme.SpaceTidy.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
+    </style>
+</resources>
