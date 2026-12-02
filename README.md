@@ -1,4 +1,4 @@
-<img src="https://github.com/d4rken-org/sdmaid-se/raw/main/.assets/banner.png" width="400" alt="Banner">
+<img src=".assets/banner.png" width="400" alt="SpaceTidy banner">
 
 # SpaceTidy: Phone Cleaner
 
@@ -69,7 +69,7 @@ sponsor ❤️.
 
 ## Screenshots
 
-<img src="https://github.com/d4rken-org/sdmaid-se/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1_dashboard.png" width="100"><img src="https://github.com/d4rken-org/sdmaid-se/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2_appcleaner.png" width="100"><img src="https://github.com/d4rken-org/sdmaid-se/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3_corpsefinder.png" width="100"><img src="https://github.com/d4rken-org/sdmaid-se/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4_systemcleaner.png" width="100"><img src="https://github.com/d4rken-org/sdmaid-se/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5_deduplicator.png" width="100"><img src="https://github.com/d4rken-org/sdmaid-se/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6_appcontrol.png" width="100"><img src="https://github.com/d4rken-org/sdmaid-se/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/7_analyzer.png" width="100"><img src="https://github.com/d4rken-org/sdmaid-se/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/8_scheduler.png" width="100">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1_dashboard.png" width="100"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2_appcleaner.png" width="100"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3_corpsefinder.png" width="100"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4_systemcleaner.png" width="100"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5_deduplicator.png" width="100"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/6_appcontrol.png" width="100"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/7_analyzer.png" width="100"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/8_scheduler.png" width="100">
 
 ## License
 
