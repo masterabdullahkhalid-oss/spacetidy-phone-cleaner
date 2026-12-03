@@ -2,14 +2,14 @@
 
 # SpaceTidy: Phone Cleaner
 
-[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/d4rken-org/sdmaid-se?include_prereleases)](https://github.com/d4rken-org/sdmaid-se/releases/latest)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/masterabdullahkhalid-oss/spacetidy-phone-cleaner?include_prereleases)](https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner/releases/latest)
 [![RB Status](https://shields.rbtlog.dev/simple/com.kmtech.spacetidy)](https://shields.rbtlog.dev/com.kmtech.spacetidy)
-[![Code tests & eval](https://img.shields.io/github/actions/workflow/status/d4rken-org/sdmaid-se/code-checks.yml?logo=githubactions&label=Code%20tests
-)](https://github.com/d4rken-org/sdmaid-se/actions)
+[![Code tests & eval](https://img.shields.io/github/actions/workflow/status/masterabdullahkhalid-oss/spacetidy-phone-cleaner/code-checks.yml?logo=githubactions&label=Code%20tests
+)](https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner/actions)
 [![Crowdin](https://badges.crowdin.net/sdmaid-se/localized.svg)](https://crowdin.com/project/sdmaid-se)
 
-[![Github Downloads](https://img.shields.io/github/downloads/d4rken-org/sdmaid-se/total.svg?label=GitHub%20Downloads&logo=github)](https://github.com/d4rken-org/sdmaid-se#download)
-[![Google Play Downloads](https://img.shields.io/endpoint?color=green&logo=google-play&logoColor=green&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.kmtech.spacetidy%26l%3DGoogle%2520Play%26m%3D%24totalinstalls)](https://github.com/d4rken-org/sdmaid-se#download)
+[![Github Downloads](https://img.shields.io/github/downloads/masterabdullahkhalid-oss/spacetidy-phone-cleaner/total.svg?label=GitHub%20Downloads&logo=github)](https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner#download)
+[![Google Play Downloads](https://img.shields.io/endpoint?color=green&logo=google-play&logoColor=green&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.kmtech.spacetidy%26l%3DGoogle%2520Play%26m%3D%24totalinstalls)](https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner#download)
 [![Discord](https://img.shields.io/badge/Discord-SDMaid-5865F2?logo=discord&logoColor=white)](https://discord.gg/8Fjy6PTfXu)
 
 > _**SpaceTidy is actively being worked on and not feature complete. Feature requests are welcome!**_
@@ -43,8 +43,8 @@ the [FAQ](https://sdmse.darken.eu/faq).
 |----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [Google Play (Release)](https://play.google.com/store/apps/details?id=com.kmtech.spacetidy) | ![https://play.google.com/store/apps/details?id=com.kmtech.spacetidy](https://img.shields.io/endpoint?color=green&logo=google-play&logoColor=green&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.kmtech.spacetidy%26gl%3DUS%26hl%3Den%26l%3DGoogle%2520Play%2520(Release)%26m%3D%24version) |
 | [Google Play (Open Testing)](https://play.google.com/apps/testing/com.kmtech.spacetidy)     | ![https://play.google.com/apps/testing/com.kmtech.spacetidy](https://img.shields.io/badge/Open%20Test%20Track%20-%20Google%20Play?logo=googleplay&logoColor=googleplay&label=Google%20Play)                                                                                              |
-| [Github (Release)](https://github.com/d4rken-org/sdmaid-se/releases)                   | ![https://github.com/d4rken-org/sdmaid-se/releases](https://img.shields.io/github/v/release/d4rken-org/sdmaid-se?display_name=release&logo=github&label=GitHub%20(Release)) ![](https://img.shields.io/github/downloads/d4rken-org/sdmaid-se/latest/total?label=%20)            |
-| [Github (Pre-Release)](https://github.com/d4rken-org/sdmaid-se/releases)               | ![https://github.com/d4rken-org/sdmaid-se/releases](https://img.shields.io/github/v/release/d4rken-org/sdmaid-se?include_prereleases&display_name=release&logo=github&label=GitHub%20(Pre-Release)) |
+| [Github (Release)](https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner/releases)                   | ![https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner/releases](https://img.shields.io/github/v/release/masterabdullahkhalid-oss/spacetidy-phone-cleaner?display_name=release&logo=github&label=GitHub%20(Release)) ![](https://img.shields.io/github/downloads/masterabdullahkhalid-oss/spacetidy-phone-cleaner/latest/total?label=%20)            |
+| [Github (Pre-Release)](https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner/releases)               | ![https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner/releases](https://img.shields.io/github/v/release/masterabdullahkhalid-oss/spacetidy-phone-cleaner?include_prereleases&display_name=release&logo=github&label=GitHub%20(Pre-Release)) |
 | [F-Droid (Main Repo)](https://f-droid.org/en/packages/com.kmtech.spacetidy/)                | ![https://f-droid.org/en/packages/com.kmtech.spacetidy/](https://img.shields.io/f-droid/v/com.kmtech.spacetidy?logo=f-droid&label=f-droid%20(latest))                                                                                                                                     |
 | [F-Droid (IzzyOnDroid)](https://apt.izzysoft.de/packages/com.kmtech.spacetidy/)             | ![https://apt.izzysoft.de/packages/com.kmtech.spacetidy/](https://img.shields.io/endpoint?url=https://apt.izzysoft.de/fdroid/api/v1/shield/com.kmtech.spacetidy&label=IzzyOnDroid%20(latest))                                                                                              |
 
@@ -63,7 +63,7 @@ sponsor ❤️.
 
 ## Get help
 
-* [Github Discussions](https://github.com/d4rken-org/sdmaid-se/discussions)
+* [Github Discussions](https://github.com/masterabdullahkhalid-oss/spacetidy-phone-cleaner/discussions)
 * [Discord](https://discord.gg/8Fjy6PTfXu)
 * [Documentation](https://sdmse.darken.eu/) and [FAQ](https://sdmse.darken.eu/faq)
 

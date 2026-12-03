@@ -131,8 +131,8 @@ class FossUpdateChecker @Inject constructor(
 
     companion object {
         private val UPDATE_CHECK_INTERVAL = Duration.ofHours(6)
-        private const val OWNER = "d4rken-org"
-        private const val REPO = "sdmaid-se"
+        private const val OWNER = "masterabdullahkhalid-oss"
+        private const val REPO = "spacetidy-phone-cleaner"
         private val FDROIDS = setOf(
             "org.fdroid.fdroid",
             "com.machiav3lli.fdroid",
